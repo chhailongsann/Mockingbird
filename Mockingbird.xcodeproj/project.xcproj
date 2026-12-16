@@ -11,43 +11,6 @@
     ],
   },
   "files": [
-    {
-      "kind": "group",
-      "path": "Packages",
-      "children": [
-        {
-          "kind": "group",
-          "path": "MockingbirdAudio",
-          "children": [
-            { "path": ".gitkeep", "target-membership": [ "Mockingbird/resources" ] },
-          ],
-        }, {
-          "kind": "group",
-          "path": "MockingbirdDatabase",
-          "children": [
-            { "path": ".gitkeep", "target-membership": [ "Mockingbird/resources" ] },
-          ],
-        }, {
-          "kind": "group",
-          "path": "MockingbirdDesignSystem",
-          "children": [
-            { "path": ".gitkeep", "target-membership": [ "Mockingbird/resources" ] },
-          ],
-        }, {
-          "kind": "group",
-          "path": "MockingbirdDomain",
-          "children": [
-            { "path": ".gitkeep", "target-membership": [ "Mockingbird/resources" ] },
-          ],
-        }, {
-          "kind": "group",
-          "path": "MockingbirdLibrary",
-          "children": [
-            { "path": ".gitkeep", "target-membership": [ "Mockingbird/resources" ] },
-          ],
-        },
-      ],
-    },
     { "path": "PROJECT_STRUCTURE.md", "target-membership": [ "Mockingbird/resources" ] },
     { "path": "README.md", "target-membership": [ "Mockingbird/resources" ] },
     { "kind": "folder", "path": "Mockingbird", "target-membership": [ "Mockingbird" ] },
