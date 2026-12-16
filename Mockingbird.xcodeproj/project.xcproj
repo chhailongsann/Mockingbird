@@ -13,25 +13,6 @@
   "files": [
     {
       "kind": "group",
-      "path": "Documentation",
-      "children": [
-        {
-          "kind": "group",
-          "path": "Architecture",
-          "children": [
-            { "path": ".gitkeep", "target-membership": [ "Mockingbird/resources" ] },
-          ],
-        }, {
-          "kind": "group",
-          "path": "Decisions",
-          "children": [
-            { "path": ".gitkeep", "target-membership": [ "Mockingbird/resources" ] },
-          ],
-        },
-        { "path": "FEATURE_SPECIFICATION.md", "target-membership": [ "Mockingbird/resources" ] },
-      ],
-    }, {
-      "kind": "group",
       "path": "Packages",
       "children": [
         {
@@ -69,13 +50,6 @@
     },
     { "path": "PROJECT_STRUCTURE.md", "target-membership": [ "Mockingbird/resources" ] },
     { "path": "README.md", "target-membership": [ "Mockingbird/resources" ] },
-    {
-      "kind": "group",
-      "path": "Scripts",
-      "children": [
-        { "path": ".gitkeep", "target-membership": [ "Mockingbird/resources" ] },
-      ],
-    },
     { "kind": "folder", "path": "Mockingbird", "target-membership": [ "Mockingbird" ] },
     {
       "kind": "group",
