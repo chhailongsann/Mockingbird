@@ -35,6 +35,17 @@
         }
       }
     },
+    "home" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home"
+          }
+        }
+      }
+    },
     "totalTracks" : {
       "comment" : "the amount of tracks",
       "extractionState" : "manual",

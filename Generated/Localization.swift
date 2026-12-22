@@ -26,12 +26,12 @@ enum Localizable {
         )
     }
 
-    static var seyha: String {
+    static var home: String {
         NSLocalizedString(
-            "seyha",
+            "home",
             tableName: "Localizable",
             bundle: .main,
-            value: "seyha",
+            value: "home",
             comment: ""
         )
     }
