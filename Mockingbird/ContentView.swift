@@ -3,8 +3,13 @@ import Playgrounds
 
 struct ContentView: View {
     var body: some View {
-        Text("Hello, world!")
-            .padding()
+      VStack(alignment: .center) {
+        Text(.appDescription)
+          .multilineTextAlignment(.center)
+        Text(Localizable.Settings.equalizer)
+        Text(Localizable.totalTracks(20))
+      }
+      .padding()
     }
 }
 
